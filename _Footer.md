@@ -1,0 +1,1 @@
+standard documentation template by [arc42](https://github.com/arc42/arc42-template)

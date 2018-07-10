@@ -1,0 +1,40 @@
+@startuml
+
+package QtSat {
+    package QtSatUi {
+        [Ui]
+        [Backend]
+    }
+    [QtSatDatabase]
+    [QtSatSignals]
+
+    database "SQLite" 
+}
+
+package "Ext. Libraries"{
+    [external lib]
+}
+
+
+
+package SatelliteService {
+    [Server]
+    database MySQL
+}
+
+
+'connections
+
+Backend <-> Ui
+Backend <-- QtSatDatabase
+QtSatSignals --> QtSatDatabase
+Backend --> QtSatSignals
+QtSatSignals -> [external lib]
+QtSatDatabase --> SQLite
+Server --> MySQL
+QtSatDatabase -> Server
+
+[external lib] -[hidden]- QtSatDatabase 
+
+@enduml
+

@@ -1,4 +1,4 @@
-# Introduction
+﻿# Introduction
 
 QtSat or qtsat is a project in the area of Orbiting Satellites Carrying Amateur Radio (short OSCAR). It provides a simple dashboard that lets user see the data of a specific satellite. The data can be logged, stored and visualized.
 
@@ -27,7 +27,7 @@ In regards to the architecture, QtSat should fulfill following quality goals
 |1.1| Extendability | Further should the architecture allow easy extension of new functionality as well maintaining old functionality |
 |2| Understandability | For an open source project is a shared understanding of code and requirements key |
 |3| Attractiveness | The application should be easy to use and fast at what it does. |
-|4| Testability | the architecture should allow easy testing of all main building blocks |
+|4| Testability | The architecture should allow easy testing of all main building blocks |
 
 ## Stakeholder
 

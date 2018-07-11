@@ -4,11 +4,9 @@ skinparam handwritten true
 actor User
 
 agent "VHF/UHF Receiver" as rx
-cloud Storage
 
-[QtSat] -left-> User
-[QtSat] -right-> Storage
-[QtSat] -up-> rx
+User -> [QtSat]
+[QtSat] <- rx
 
 
 @enduml
